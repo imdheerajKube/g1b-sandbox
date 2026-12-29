@@ -1,8 +1,9 @@
-// yaml
 name: lifecycle-merge-check
+
 on:
   push:
   pull_request:
+
 jobs:
   check:
     name: nuvira/lifecycle-merge-check
